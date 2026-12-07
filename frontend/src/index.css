@@ -1,0 +1,26 @@
+/* Tailwind without its preflight reset: the design kit (public/assets/system.css) is the page's base layer.
+   Every utility carries the tw: prefix (tw:mt-6, tw:max-sm:p-6), because the kit has classes of the same
+   name (grid, start-7, span-6) that mean something else. Kit rules are unlayered, so a utility that must
+   win over one of them also carries Tailwind's ! suffix (tw:aspect-square!). */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --color-brand: #8b3dff;
+  --color-brand-soft: #b98aff;
+  --color-ink: #f4f1fb;
+  --color-night: #0b0816;
+  --color-surface: #151027;
+  --font-sans: "Rethink Sans", system-ui, sans-serif;
+}
+
+/* The React root is a wrapper the kit does not know: it must not become a box of its own. */
+#root { display: contents; }
+
+/* pinned-chapters on a phone: the moment's still keeps the section at its two phone screens, with larger steps.
+   These target the moment's own state class (.is-live), which utilities cannot reach with enough weight. */
+@media (max-width: 639px) {
+  main > #how[data-moment]:not(.is-live) { min-height: 200lvh; }
+  #how:not(.is-live) .mo-pc__visual > img { width: 100%; aspect-ratio: 16 / 15; max-height: none; }
+}
