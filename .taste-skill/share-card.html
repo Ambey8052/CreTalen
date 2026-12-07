@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Rethink Sans", sans-serif; color: #f4f1fb;
+    background:
+      radial-gradient(circle at 82% 46%, rgba(139, 61, 255, .32), transparent 42%),
+      #0b0816;
+    display: grid; grid-template-columns: 640px 560px;
+  }
+  .text { padding: 52px 0 48px 64px; display: flex; flex-direction: column; }
+  .logo { height: 60px; width: auto; align-self: flex-start; }
+  h1 { font-weight: 450; font-size: 56px; line-height: 1.04; letter-spacing: -0.03em; margin-top: 40px; }
+  h1 span { color: #b98aff; }
+  .lead { font-size: 22px; line-height: 1.4; color: #c9c2dc; margin-top: 18px; max-width: 30ch; }
+  ul { list-style: none; margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; max-width: 520px; }
+  li { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 500; background: #151027; border: 1px solid #2a2240; border-radius: 12px; padding: 12px 14px; }
+  li i { width: 34px; height: 34px; border-radius: 9px; background: #8b3dff; display: grid; place-items: center; font-style: normal; font-size: 17px; flex: none; }
+  .art { position: relative; }
+  .art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+  <div class="text">
+    <img class="logo" src="../img/cretalent-logo.png" alt="">
+    <h1>Talent management <span>for creators</span></h1>
+    <p class="lead">We handle the business side, so influencers with 10k to 100k followers can keep filming.</p>
+    <ul>
+      <li><i>₹</i>Brand deals closed</li>
+      <li><i>▶</i>Reels edited</li>
+      <li><i>%</i>GST &amp; contracts</li>
+      <li><i>★</i>Studios by the hour</li>
+    </ul>
+  </div>
+
+  <div class="art">
+    <!-- a cartoon creator filming in front of a ring light, with the four services floating round her -->
+    <svg viewBox="0 0 560 630" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- ring light -->
+      <circle cx="292" cy="300" r="190" stroke="#2a2240" stroke-width="30"/>
+      <circle cx="292" cy="300" r="190" stroke="#ffd98a" stroke-width="10" stroke-dasharray="2 22" opacity=".9"/>
+      <circle cx="292" cy="300" r="172" stroke="#8b3dff" stroke-width="3" opacity=".6"/>
+      <!-- stand -->
+      <path d="M292 490v110M292 600l-60 24M292 600l60 24" stroke="#3a3157" stroke-width="10"/>
+
+      <!-- body -->
+      <path d="M182 630c0-92 48-150 110-150s110 58 110 150z" fill="#8b3dff"/>
+      <path d="M262 480l30 38 30-38" fill="#f4f1fb" opacity=".9"/>
+      <!-- neck -->
+      <path d="M274 440h36v44c0 10-36 10-36 0z" fill="#e0a27c"/>
+      <!-- hair back -->
+      <path d="M206 300c-6-92 44-150 92-150 60 0 100 52 94 150-2 40 10 80-6 112-26-6-30-40-30-40H244s-6 36-34 40c-14-34 0-70-4-112z" fill="#3b2418"/>
+      <!-- face -->
+      <ellipse cx="294" cy="320" rx="76" ry="90" fill="#f0b48c"/>
+      <!-- fringe -->
+      <path d="M216 300c4-70 50-108 92-104 46 4 82 40 82 92-46-4-84-28-104-58-14 34-40 58-70 70z" fill="#4a2c1d"/>
+      <!-- cheeks -->
+      <circle cx="252" cy="352" r="12" fill="#ff8fa3" opacity=".55"/>
+      <circle cx="338" cy="352" r="12" fill="#ff8fa3" opacity=".55"/>
+      <!-- eyes -->
+      <path d="M254 326c6-8 18-8 24 0M312 326c6-8 18-8 24 0" stroke="#2b1a12" stroke-width="5"/>
+      <!-- smile -->
+      <path d="M270 364c14 20 40 20 52 0" fill="#fff" stroke="#2b1a12" stroke-width="4"/>
+      <!-- earring -->
+      <circle cx="220" cy="350" r="6" fill="#ffd98a"/>
+
+      <!-- arm holding the phone -->
+      <path d="M392 560c30-40 40-90 30-130" stroke="#8b3dff" stroke-width="34"/>
+      <circle cx="420" cy="420" r="20" fill="#f0b48c"/>
+      <!-- phone -->
+      <rect x="392" y="338" width="62" height="104" rx="12" fill="#151027" stroke="#f4f1fb" stroke-width="4"/>
+      <circle cx="423" cy="356" r="4" fill="#f4f1fb"/>
+      <path d="M415 380l18 11-18 11z" fill="#ff5a7a"/>
+      <circle cx="440" cy="426" r="5" fill="#ff5a7a"/>
+
+      <!-- floating service badges -->
+      <g>
+        <rect x="56" y="112" width="96" height="96" rx="24" fill="#151027" stroke="#8b3dff" stroke-width="3" transform="rotate(-8 104 160)"/>
+        <text x="104" y="176" text-anchor="middle" font-family="Rethink Sans, sans-serif" font-size="52" fill="#b98aff" transform="rotate(-8 104 160)">₹</text>
+      </g>
+      <g>
+        <rect x="430" y="100" width="88" height="88" rx="22" fill="#151027" stroke="#8b3dff" stroke-width="3" transform="rotate(8 474 144)"/>
+        <path d="M462 124l30 20-30 20z" fill="#ff5a7a" transform="rotate(8 474 144)"/>
+      </g>
+      <g>
+        <rect x="40" y="420" width="104" height="70" rx="18" fill="#f4f1fb" transform="rotate(-6 92 455)"/>
+        <text x="92" y="467" text-anchor="middle" font-family="Rethink Sans, sans-serif" font-size="30" font-weight="600" fill="#0b0816" transform="rotate(-6 92 455)">GST</text>
+      </g>
+      <!-- sparkles -->
+      <path d="M180 70l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#ffd98a"/>
+      <path d="M500 270l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#b98aff"/>
+      <path d="M40 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f4f1fb"/>
+      <!-- hearts -->
+      <path d="M470 228c-8-12-26-4-18 10l18 16 18-16c8-14-10-22-18-10z" fill="#ff5a7a"/>
+    </svg>
+  </div>
+</body>
+</html>
